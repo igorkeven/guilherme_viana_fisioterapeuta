@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dr. Guilherme Viana Medical Website Design System
+   Colors: Medical Blue, Elegant Gold, Clean White
+   All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    /* Medical Blue - Professional and trustworthy */
+    --primary: 217 91% 46%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 40%;
+
+    /* Light blue for secondary elements */
+    --secondary: 214 100% 97%;
+    --secondary-foreground: 217 91% 46%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 220 15% 45%;
+
+    /* Elegant gold for accents */
+    --accent: 32 95% 44%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 45 100% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 46%;
+
+    --radius: 0.75rem;
+
+    /* Medical website specific colors */
+    --medical-blue: 217 91% 46%;
+    --medical-blue-light: 214 100% 97%;
+    --medical-gold: 32 95% 44%;
+    --medical-gold-light: 45 100% 95%;
+    --text-primary: 220 15% 15%;
+    --text-secondary: 220 15% 45%;
+    --text-muted: 220 15% 65%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 46%), hsl(214 100% 60%));
+    --gradient-gold: linear-gradient(135deg, hsl(32 95% 44%), hsl(45 95% 50%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 46% / 0.95), hsl(214 100% 60% / 0.95));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(217 91% 46% / 0.15);
+    --shadow-gold: 0 4px 20px hsl(32 95% 44% / 0.2);
+    --shadow-card: 0 8px 32px hsl(220 15% 15% / 0.1);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary-hover: 214 100% 92%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 32 95% 44%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 45 100% 95%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+
+    /* Medical website specific colors - dark mode */
+    --medical-blue: 217 91% 60%;
+    --medical-blue-light: 217 32% 17.5%;
+    --medical-gold: 32 95% 50%;
+    --medical-gold-light: 32 32% 17.5%;
+    --text-primary: 210 40% 98%;
+    --text-secondary: 215 20.2% 65.1%;
+    --text-muted: 215 20.2% 50%;
+
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(214 100% 70%));
+    --gradient-gold: linear-gradient(135deg, hsl(32 95% 50%), hsl(45 95% 60%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 60% / 0.95), hsl(214 100% 70% / 0.95));
+
+    /* Dark mode shadows */
+    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.3);
+    --shadow-gold: 0 4px 20px hsl(32 95% 50% / 0.3);
+    --shadow-card: 0 8px 32px hsl(0 0% 0% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
